@@ -1,0 +1,9 @@
+isp_s = 300.000
+exhaust_velocity_mps = 2941.995
+initial_mass_kg = 1000.000
+final_mass_kg = 200.000
+propellant_mass_kg = 800.000
+mass_ratio = 5.000000
+propellant_mass_fraction = 0.800000
+delta_v_mps = 4734.958
+delta_v_km_s = 4.734958

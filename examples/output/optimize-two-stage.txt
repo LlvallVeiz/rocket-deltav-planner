@@ -1,0 +1,18 @@
+total_delta_v_mps = 9400.000
+method = Lagrange condition c_i*(1-epsilon_i*R_i)=k, bisection on k
+Stage 1: isp_s=311.0 epsilon=0.0800 optimal_dv_mps=4505.893
+Stage 2: isp_s=348.0 epsilon=0.1000 optimal_dv_mps=4894.107
+optimal_payload_fraction = 0.024765
+optimal_gross_mass_kg = 40380.064
+Stage 1: equal_dv_mps=4700.000
+Stage 2: equal_dv_mps=4700.000
+equal_payload_fraction = 0.024674
+equal_gross_mass_kg = 40529.193
+improvement_percent = 0.3693
+
+payload_kg = 1000.000
+total_delta_v_mps = 9400.000
+gross_mass_kg = 40380.064
+payload_fraction = 0.024765
+Stage 1: isp_s=311.0 epsilon=0.0800 dv_mps=4505.893 mass_ratio=4.381565 lambda=0.192063 pi=0.161118 payload_above_kg=6505.973 structural_kg=2709.927 propellant_kg=31164.163 initial_kg=40380.064 final_kg=9215.901
+Stage 2: isp_s=348.0 epsilon=0.1000 dv_mps=4894.107 mass_ratio=4.195785 lambda=0.181621 pi=0.153705 payload_above_kg=1000.000 structural_kg=550.597 propellant_kg=4955.376 initial_kg=6505.973 final_kg=1550.597

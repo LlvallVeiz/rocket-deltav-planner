@@ -1,0 +1,23 @@
+Falcon-9-like approximation (public-data estimate, not SpaceX data).
+
+This scenario is an order-of-magnitude sizing exercise inspired by
+the Falcon 9's public configuration: a two-stage kerosene/LOX
+vehicle whose first-stage Merlin 1D engines are publicly quoted at
+282 s specific impulse at sea level and 311 s in vacuum, with a
+vacuum Merlin upper stage quoted at 348 s (see docs/RESEARCH.md).
+
+Assumptions made here (all approximations, chosen for illustration):
+  Stage 1: Isp 300 s (an ascent-averaged value between the quoted
+           sea-level and vacuum figures), epsilon 0.06
+  Stage 2: Isp 348 s, epsilon 0.08
+  Payload: 15000 kg to LEO (9400 m/s budget)
+
+The structural coefficients are assumed, not measured; real stage
+dry masses, propellant reserves, throttling, gravity/drag loss
+profiles, and booster-recovery penalties are not modelled. The
+resulting gross mass is therefore a plausibility check of the
+sizing equations, not a reconstruction of the real vehicle.
+
+Command:
+
+  rocket-deltav-planner stage --payload 15000 --dv 9400 --stages 300:0.06,348:0.08 --strategy optimal

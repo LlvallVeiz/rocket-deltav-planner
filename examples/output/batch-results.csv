@@ -1,0 +1,9 @@
+name,mode,total_delta_v_mps,gross_mass_kg,propellant_mass_kg,payload_fraction
+hand-check,single,4734.958,1000.000,800.000,0.050000
+kerosene-single,single,5229.909,5000.000,4100.000,0.020000
+two-stage-kerosene,staged,9400.000,47027.836,42345.609,0.021264
+two-stage-mixed,staged,9400.000,40380.064,36119.539,0.024765
+two-stage-mixed-equal,staged,9400.000,40529.193,36268.656,0.024674
+three-stage,staged,9400.000,11144.412,9665.490,0.044866
+falcon9-like,staged,9400.000,522744.698,475646.655,0.028695
+gto-two-stage,staged,11825.730,168084.296,153483.961,0.005949

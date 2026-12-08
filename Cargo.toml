@@ -1,0 +1,17 @@
+[package]
+name = "rocket-deltav-planner"
+version = "1.0.0"
+edition = "2021"
+description = "Tsiolkovsky rocket-equation and multistage delta-v planner: staging sizing, optimal delta-v distribution, mission budgets, sensitivity sweeps, and batch scenarios."
+license = "MIT"
+
+[lib]
+name = "rocket_deltav_planner"
+path = "src/lib.rs"
+
+[[bin]]
+name = "rocket-deltav-planner"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3

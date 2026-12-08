@@ -1,0 +1,17 @@
+PASS rocket equation Isp=300 m0=1000 mf=200                     got=4734.958291 want=4734.958291 tol=1.0e-6 m/s
+PASS mass ratio round-trip for hand delta-v                     got=5.000000 want=5.000000 tol=1.0e-9 ratio
+PASS sizing inverse mf=200 to hand delta-v                      got=1000.000000 want=1000.000000 tol=1.0e-6 kg
+PASS propellant mass fraction 1000/200                          got=0.800000 want=0.800000 tol=1.0e-12 fraction
+PASS stage payload fraction Isp=311 eps=0.08 dv=3000            got=0.319504 want=0.319504 tol=1.0e-9 fraction
+PASS stage payload ratio lambda Isp=311 eps=0.08 dv=3000        got=0.469517 want=0.469517 tol=1.0e-9 ratio
+PASS staging benefit ratio two-stage/one-stage dv=6000          got=1.569612 want=1.569612 tol=1.0e-9 ratio
+PASS equal Isp/epsilon optimum equals equal split               got=0.000000 want=0.000000 tol=1.0e-6 m/s
+PASS optimum payload fraction >= equal split (mixed stages)     got=0.024765 want=0.024674 tol=0.0e0 fraction
+PASS optimum payload fraction >= grid search best (25 m/s steps) got=0.024765 want=0.024765 tol=0.0e0 fraction
+PASS sized vehicle mass balance                                 got=0.000000 want=0.000000 tol=1.0e-6 kg
+PASS explicit stack delta-v ms=80 mp=920 payload=100            got=5325.330474 want=5325.330474 tol=1.0e-6 m/s
+PASS explicit stack epsilon ms=80 mp=920                        got=0.080000 want=0.080000 tol=1.0e-12 fraction
+PASS LEO 300 km circular speed                                  got=7725.760232 want=7725.760232 tol=1.0e-6 m/s
+PASS Hohmann LEO300 to GEO total delta-v                        got=3892.554387 want=3892.554387 tol=1.0e-6 m/s
+PASS LEO loss allowance (9400 - circular speed)                 got=1674.239768 want=1674.239768 tol=1.0e-6 m/s
+16/16 checks passed

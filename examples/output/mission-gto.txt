@@ -1,0 +1,18 @@
+mission = gto (Geostationary transfer orbit)
+from = Earth surface
+to = GTO (apogee at GEO radius)
+component: surface to LEO (incl. losses) = 9400.000 m/s
+component: LEO to GTO insertion burn (Hohmann dv1) = 2425.730 m/s
+ideal_dv_mps = 10151.490
+loss_allowance_mps = 1674.240
+total_dv_mps = 11825.730
+total_dv_km_s = 11.825730
+notes = GTO insertion is the first Hohmann burn only; the apogee circularisation burn is performed by the payload and is counted in the geo budget, not here. Coplanar equatorial geometry; plane change excluded.
+
+vehicle sized for total_dv_mps = 11825.730 (strategy = optimal)
+payload_kg = 1000.000
+total_delta_v_mps = 11825.730
+gross_mass_kg = 168084.285
+payload_fraction = 0.005949
+Stage 1: isp_s=311.0 epsilon=0.0800 dv_mps=5798.175 mass_ratio=6.693407 lambda=0.081590 pi=0.075436 payload_above_kg=12679.537 structural_kg=12432.380 propellant_kg=142972.368 initial_kg=168084.285 final_kg=25111.917
+Stage 2: isp_s=348.0 epsilon=0.1000 dv_mps=6027.555 mass_ratio=5.848620 lambda=0.085620 pi=0.078867 payload_above_kg=1000.000 structural_kg=1167.954 propellant_kg=10511.583 initial_kg=12679.537 final_kg=2167.954

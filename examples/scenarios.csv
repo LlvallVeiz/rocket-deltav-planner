@@ -1,0 +1,9 @@
+name,mode,isp_s,initial_mass_kg,final_mass_kg,payload_kg,target_delta_v_mps,stages,strategy
+hand-check,single,300,1000,200,50,,,
+kerosene-single,single,311,5000,900,100,,,
+two-stage-kerosene,staged,,,,1000,9400,311:0.08;311:0.08,optimal
+two-stage-mixed,staged,,,,1000,9400,311:0.08;348:0.10,optimal
+two-stage-mixed-equal,staged,,,,1000,9400,311:0.08;348:0.10,equal
+three-stage,staged,,,,500,9400,300:0.09;320:0.08;450:0.12,optimal
+falcon9-like,staged,,,,15000,9400,300:0.06;348:0.08,optimal
+gto-two-stage,staged,,,,1000,11825.73,311:0.08;348:0.10,optimal

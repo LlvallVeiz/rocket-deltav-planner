@@ -1,0 +1,16 @@
+Three-stage vehicle with a hydrogen upper stage, 500 kg payload to LEO.
+
+Stage parameters (Isp in seconds, epsilon structural coefficient):
+  Stage 1: 300 s, epsilon 0.09  (kerosene/LOX booster)
+  Stage 2: 320 s, epsilon 0.08  (kerosene/LOX sustainer)
+  Stage 3: 450 s, epsilon 0.12  (hydrogen/LOX upper stage; the larger
+                                 epsilon reflects bulky hydrogen tanks)
+
+Commands:
+
+  rocket-deltav-planner stage --payload 500 --dv 9400 --stages 300:0.09,320:0.08,450:0.12 --strategy optimal
+  rocket-deltav-planner stage --payload 500 --dv 9400 --stages 300:0.09,320:0.08,450:0.12 --strategy equal
+
+The high-Isp third stage takes the largest share of the delta-v in
+the optimal distribution despite its poorer structural coefficient.
+The same scenario is row "three-stage" in examples/scenarios.csv.
